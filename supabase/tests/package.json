@@ -1,0 +1,13 @@
+{
+  "name": "hf-truck-db-tests",
+  "private": true,
+  "type": "module",
+  "description": "Applies supabase/migrations to a throwaway local Postgres and checks RLS + RPC behaviour.",
+  "scripts": {
+    "test": "node rls.test.mjs ../.."
+  },
+  "dependencies": {
+    "embedded-postgres": "19.0.0-beta.20",
+    "pg": "^8.23.1"
+  }
+}

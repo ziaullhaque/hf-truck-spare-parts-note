@@ -1,0 +1,28 @@
+# dependencies
+node_modules
+supabase/tests/node_modules
+
+# build output
+dist
+dist-ssr
+*.local
+*.tsbuildinfo
+
+# environment — never commit secrets
+.env
+.env.*
+!.env.example
+
+# supabase cli
+supabase/.temp
+supabase/.branches
+
+# logs & editors
+logs
+*.log
+npm-debug.log*
+.DS_Store
+.vscode/*
+!.vscode/extensions.json
+.idea
+.netlify
